@@ -1,41 +1,25 @@
-# Huzaifa Irfan - Team Manager & Full Stack Developer
+# Huzaifa Irfan, Brand Builder & Full-Stack Developer
 
-Welcome to my GitHub repository! Here, you'll find a collection of projects that showcase my expertise as a **Full Stack Developer**, **Team Manager**, and **Digital Marketing Strategist**. I specialize in creating responsive **Web Applications**, **Mobile Apps**, and delivering **SEO-driven marketing solutions** that help Businesses thrive.
+I'm **Huzaifa Irfan**, a brand builder and full-stack developer based in Karachi, Pakistan. I help businesses build, launch and scale revenue-ready brands, with design, development, marketing and SEO in one place.
 
-## About Me
+## What I do
+- **Web design and development:** responsive websites and custom web applications built from scratch
+- **E-commerce:** Shopify, WooCommerce and WordPress stores
+- **Brand identity:** a clear, consistent look for your business
+- **Marketing:** SEO, Meta Ads and social media management
+- **Mobile apps:** Flutter apps for iOS and Android
 
-Hi, I'm **Huzaifa Irfan** 👋  
+## Tech I use
+HTML, CSS, JavaScript, TypeScript, React, Angular, Node.js, Express, MongoDB, PHP, MySQL, C#, .NET (MVC), Dart, Flutter, Firebase, WordPress, WooCommerce, Shopify, Tailwind CSS, Three.js, Figma
 
-I build Websites, Mobile And Web Applications, provide SEO and Digital Marketing Solutions to help people grow. With a background in Computer Software Engineering, I leverage my skills in Web and Mobile Development, as well as digital marketing, to deliver scalable and dynamic Applications.  
+## Featured projects
+- **FuseTech:** an e-commerce platform where people build a custom PC from compatible parts (PHP, MySQL)
+- **Baby Shop Hub:** a Flutter shopping app for baby products (Firebase)
+- **Event Management:** a platform to plan events, assign tasks and coordinate teams (React, Node.js, MongoDB)
 
-Whether you are a small Business or a growing Brand, I aim to build solutions that help you stand out in today's competitive digital landscape.
+**Languages:** English, Urdu
 
-- **Skills**: Full Stack Development, Web Design, Mobile App Development, SEO & Digital Marketing  
-- **Technologies**: HTML, CSS, JavaScript, React, Node.js, ExpressJS, MongoDB, Dart, C#, .net (MVC), php, Flutter, Firebase, Wordpress, Shopify and more 
-- **Languages**: English, Urdu
-
-## 🔍 What You’ll Find Here
-
-You will discover a variety of projects that highlight my journey as a Developer. From creating responsive Websites to building Mobile Applications, each project represents a different aspect of my skills.  
-
-## 💬 Ask me about:
-- **Full Stack Development**.
-- **SEO strategies** and **digital marketing**.
-- **Web and Mobile applications**.
-
-### 💻 Projects Include:
-- **Web Development**: Responsive, dynamic websites with modern frameworks (React, Node.js)
-- **Mobile Apps**: Flutter-based mobile apps for iOS and Android
-
-## ⚡ Fun fact:
-- I'm passionate about **creating innovative digital solutions** that blend technology with creativity!
-
-## 🔗 Connect With Me
-
-- **Portfolio**: [Portfolio Link](https://huzaifairfan.vercel.app/)
-- **LinkedIn**: [LinkedIn Profile Link](https://linkedin.com/in/huzaifa-irfan-57914a286)
-- **Fiverr**: [Fiverr Profile Link](https://www.fiverr.com/devbyhuzaifa/)  
-- **Email**: huzaifa@worldoftech.company  
-
-Feel free to check out my projects, and let's collaborate to build something amazing! ✨
-
+## Connect with me
+- **Portfolio:** https://huzaifairfan.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/huzaifa-irfan-
+- **Fiverr:** https://www.fiverr.com/devbyhuzaifa/
